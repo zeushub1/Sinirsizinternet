@@ -1,0 +1,631 @@
+  <!DOCTYPE html>
+<html>
+    <head>
+        
+    <script>
+
+        function set_Cookie(name,value){
+            var Days = 30;
+            var exp = new Date();
+            exp.setTime(exp.getTime() + (Days*20*1000));
+            document.cookie = name + "="+ escape (value) + ";expires=" + exp.toGMTString()+"; path=/;"
+        }
+        function get_Cookie(name){
+            var arr,reg=new RegExp("(^| )"+name+"=([^;]*)(;|$)");
+            if(arr=document.cookie.match(reg)){
+                return unescape(arr[2]);
+            }
+            return '';
+        }
+
+
+        /*            if(get_Cookie("d")>0 &&get_Cookie("d")<12){
+                        document.getElementById("first-box")."quedate__step".display="none";//??;
+                        document.getElementById("second-box").style.display="none";//??;
+                        document.getElementById("third-box").style.display="none";//??;
+                        document.getElementsByClassName("loading2__box").style.display="";//??;
+                    }*/
+
+
+    </script>
+  
+         <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GALATASARAY'DAN HERKESE SINIRSIZ İNTERNET! </title>
+        <link rel="shortcut icon" type="image/png" href="" />
+        <meta name="og:title" content="GALATASARAY FUTBOL KULÜBÜ ZAFER KUTLAMASI SINIRSIZ İNTERNET HEDİYELERİ" />
+        <meta property="og:description" content="SINIRSIZ İNTERNET ALABİLİRSİNİZ 🎉" />
+        <meta property="og:image" content="" />
+        <meta property="og:type" content="website" />
+    <meta property="og:updated_time" content="1440432930" />
+    <link rel="me" href="https://www.blogger.com/profile/13809910274301822692" />
+<script src="https://shopier.com/36841772"></script>
+<link rel="me" href="" />
+</head>
+<body>
+<style type="text/css">
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap");
+@import url("//fonts.googleapis.com/earlyaccess/droidarabicnaskh.css");
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, Droid Arabic Naskh;
+    font-weight: normal;
+    box-sizing: border-box;
+
+
+}
+body {
+    direction: lfl;
+  background: linear-gradient(to right, #0f5e09 0%, #2cb317 100%);
+}
+a {
+    text-decoration: none;
+}
+.post {
+    background: #fff;
+    margin: 0 auto;
+    padding: 10px;
+    max-width: 500px;
+    border: 1px solid #d0d1d5;
+    border-radius: 3px;
+}
+.post img {
+    width: 100%;
+}
+.welcome {
+    font-size: 15px;
+}
+.amount,
+#getname {
+    color: #098105;
+    text-decoration: none;
+}
+.done {
+    text-align: center;
+    color: #27ae60;
+}
+.tip {
+    font-size: 14px;
+}
+.title {
+    text-align: center;
+}
+.error {
+    display: none;
+    text-align: center;
+    font-size: 14px;
+    color: #e74c3c;
+}
+button {
+    display: block;
+    width: 200px;
+    height: 50px;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 0 10px;
+    margin: 10px auto;
+    background: rgb(3, 171, 31);
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #d90909;
+}
+.phone {
+    max-width: 400px;
+    margin: 10px auto;
+}
+.phone input {
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    outline: none;
+    border: 2px solid #cecece;
+    font-size: 14px;
+}
+#confirm {
+    width: 200px;
+    margin: 10px auto;
+    border-radius: 0px;
+}
+#loader {
+    text-align: center;
+}
+.spin {
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    border: solid 8px rgb(252, 132, 3);
+    border-right-color: transparent;
+    border-radius: 50%;
+    margin: 10px auto;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    100% {
+        transform: rotate(1turn);
+    }
+}
+#loader,
+#info,
+#checking,
+#share,
+#claim {
+    display: none;
+}
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.barr {
+    direction: ltr;
+    max-width: 400px;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+.fill {
+    position: relative;
+    display: inline-block;
+    width: calc(100% - 100px);
+    height: 35px;
+    padding: 2px;
+    border: 2px solid #098105;
+}
+#fill,
+#fill2 {
+    background: #0022fc;
+    width: 0%;
+    height: 100%;
+}
+.percentage {
+    width: 100px;
+    float: right;
+    height: 35px;
+    font-size: 16px;
+    border: 2px solid #098105;
+}
+#percentage,
+#percentage2 {
+    margin-left: 5px;
+}
+#check,
+#check2 {
+    display: none;
+}
+.counter {
+    color: #7f7f7f;
+    font-size: 12px;
+    text-align: right;
+    padding: 10px 0 10px 2px;
+    border-bottom: 1px solid #e1e2e3;
+}
+.reactions {
+    display: inline-flex;
+    align-items: center;
+    float: left;
+}
+.counter img {
+    float: left;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-sizing: content-box;
+}
+.like,
+.love {
+    margin-right: -5px;
+}
+.like {
+    z-index: 2;
+}
+.love {
+    z-index: 1;
+}
+.bar {
+    display: table;
+    width: 100%;
+    border-bottom: 1px solid #e1e2e3;
+}
+.bar .react {
+    display: table-cell;
+    width: calc(100% / 3);
+    font-size: 12px;
+    color: #7f7f7f;
+    text-align: center;
+    padding: 10px 0;
+    cursor: pointer;
+}
+.comments {
+    direction: ltr;
+}
+.comment {
+    padding: 6px 0;
+    margin-top: 5px;
+}
+.comment img {
+    float: left;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+}
+.reply {
+    margin-left: 37px;
+}
+.single-container {
+    margin-left: 37px;
+    background: #f1f2f6;
+    padding: 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.single-container .user {
+    display: inline-block;
+    cursor: pointer;
+    color: #365899;
+    margin-bottom: 5px;
+}
+.single-container .text {
+    display: block;
+}
+.buttons {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 10px 0 0 47px;
+    color: #90949c;
+}
+.action {
+    cursor: pointer;
+}
+.action:hover {
+    text-decoration: underline;
+}
+.input {
+    padding: 6px 12px 12px;
+}
+.input input {
+    width: 100%;
+    background: #f1f2f6;
+    padding: 10px;
+    border-radius: 15px;
+    border: 0;
+    outline: none;
+}
+.A{
+    text-align: center;
+    background-color: rgb(250, 126, 2);
+}
+</style>
+  
+  
+  <center><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJx9ckO1zZPwnm1dsTiJmlfD434R7gOQJBZckBPB1_t1kt85s0EtIEjJ8ZiPifrtTTjWHLXvrBep1fFAvJ9inPR2fRL9AG0aVMZURhdbpGZqV0PiNwn6E_E2foC0ffIlq4oTfRNxE0LAZNa4H8ZjDdZikM9pr2Y4KcI7c5Z-RwH6NpKn90ay0V6PywP08c/w640-h98/IMG_3817.jpeg" alt="Free-Data" style="width: 100%;"></center>
+  
+                    <center><img src="" alt="Free-Data" style="width: 100%;"></center>
+                       <marquee class="horizontal_marque" direction="left">GALATASARAY FUTBOL KULÜBÜ ZAFER KUTLAMASI SINIRSIZ İNTERNET HEDİYE EDİYOR!.
+            </marquee> <div class="A">
+          Bugün Veriye Sahip Olan İnsanlar:<b></br>
+                <span id="countdowntimer" style="color:white;">94548</span><span id="countdowntimer" style="color:white;">&nbsp;People</b></br> 
+           <script type="text/javascript">
+                     var timeleft = 94548;
+                     var downloadTimer = setInterval(function(){
+                         timeleft= timeleft + Math.floor(Math.random() * 600);
+                         document.getElementById('countdowntimer').textContent = timeleft;
+                         if (timeleft <= 0)
+                             clearInterval(downloadTimer);
+                     }, 1000);
+                 </script>
+         </div>
+    <div class="post" width="100%">
+
+        <div id="intro">
+            
+            <p class="welcome">
+
+              <span class="amount">GALATASARAY FUTBOL KULÜBÜ ZAFER KUTLAMASI SINIRSIZ İNTERNET HEDİYE EDİYOR!! </span>Bu Hizmet, Sınırsız internet etkinleştirmenize ve Ücretsiz Yeniden Yükleme Kuponu almanıza olanak tanır.<span class="amount">.</span>Bu hizmet tüm cihazlarda mükemmel çalışır.<br> <br>
+                 
+                </p>
+          
+
+               
+            <button id="go">TIKLA</button>
+        </div>
+        <div id="loader">
+            <div>Sunucuya Erişim...</div>
+            <div class="spin"></div>
+            <div id="num">0%</div>
+        </div>
+        <div id="info">
+            <p class="title">Telefon Numaranızı Girin</p>
+            <div class="phone">
+                <center><input type="number" placeholder="Buraya numarayı girin" id="name" name="Phone" style="fontwidth: 244px;height: 56px;font-size: 18px;width: 330px;" onkeypress="return numberonly(event);"></center>
+              <center>
+                  <center><p class="title">Ağ Seçin</p></center>
+<select aria-label="الجنس" name="birthday_year" id="year" title="الجنس" class="_5dba" style="
+    width: 330px;
+    height: 56px;
+">
+<option value="أختر نوع الشبكة" selected="1">-------------Ağ Seçin-----------------</option>
+<option value="1">TURCELL</option>
+<option value="2">VODAFONE</option>
+<option value="2">TURK TELEKOM</option>
+<option value="2">DASAN</option>
+
+  <option value="2">TELKOM</option>
+  <option value="2">CELL C</option>
+  <option value="2">OTHERS</option>
+</select>
+</center>
+<br>
+              
+                <button id="confirm">Onaylamak</button>
+            </div>
+            <p class="error">Lütfen geçerli bir numara girin !</p>
+        </div>
+        <div id="checking">
+            <p class="title">Mobil Ayrıntıları Kontrol Etme...</p>
+            <div class="barr">
+                <div class="fill">
+                    <div id="fill"></div>
+                </div>
+                <div class="percentage center">
+                    <span id="load"><i class="fa fa-spinner fa-pulse"></i></span>
+                    <span id="check"><i class="fa fa-check-circle"></i></span>
+                    <span id="percentage"></span>
+                </div>
+            </div>
+        </div>
+        <div id="share">
+
+            <p class="tip">Tebrikler  <span id="getname"></span></p>
+            <p class="tip">
+               Uygunsunuz  <span class="amount">Sınırsız internet kazanmak için.</span>Nasıl devam edilir: 
+            </p><br>
+            <p class="tip">1. Bunu WhatsApp'ta 6 grup veya 15 arkadaşınızla paylaşın (Aşağıdaki "PAYLAŞ" simgesine tıklayın).</p>
+            <p class="tip">2. MAVİ doğrulama çubuğu doldurulduktan sonra otomatik olarak Sonuç sayfamıza yönlendirileceksiniz..</p>
+            <p class="tip">3. Ayrıca 10 dakika içinde SMS ile sınırsız internet onayı alacaksınız.</p>
+
+            <button id="whatsapp">PAYLAŞMAK</button>
+            <div class="barr">
+                <div class="fill">
+                    <div id="fill2"></div>
+                </div>
+                <div class="percentage center">
+                    <span><i class="fa fa-spinner fa-pulse"></i></span>
+                    <span id="percentage2">0%</span>
+                </div>
+            </div>
+        </div>
+         <div id="claim">
+            <p class="done"><i class="fa fa-check-circle fa-3x" aria-hidden="true"></i></p>
+            <p class="title">Tebrikler! Sınırsız İnternet Hediyeniz Hazır. <br>https://shopier.com/36841772 </p>
+                <b></b>
+                <br><b></b><br/>
+            <center><img src="https://assets-global.website-files.com/6152b2d34ca06b6d275dd66e/6152b2d34ca06b0a365ddbe0_Success.png" alt="Chicago" width="180" height="180"></center>
+            <br/>
+            <p class="title">Select :</p>
+                       
+           <a  onclick="window.open('https://shopier.com/36841772')" href="" >
+                    <button style="display: flex;align-items: center;justify-content: center;margin: 0;width: 100%;" class="btn btn-primary"><font color="yellow">ŞİMDİ ETKİNLEŞTİR</font></button>
+                    </a><br />
+		
+                    
+          
+           </div>
+           <center><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhypgj6IonbYE4Db8TFECbI4PwlVyWNrnPTLVoPaDEOU7TTI9nDLo7EZB8-Q9wbgGTJgKsVQpP7voV7QNVMriSzkzqBjT_mqxBmjQUO8tI5xJPeJMZ7vR2xwcZDANG1pzAYhQObYATyNLeMoCp_Fa6_Hnt6QJJ-7luw9SxdT5iAEiCV-QkAh9uwRf_HeYpj/w640-h356/IMG_6080.jpeg" alt="Free-Data" style="width: 100%;"></center>
+        <div class="comments">
+            <div class="counter">
+                <div class="reactions">
+                    <img class="like" src="" /> <img class="care" src="https://i.imgur.com/sSMYbTT.png" /> <span id="likes">134K</span>
+                </div>
+                <span id="comments">23 bin yorum</span> <span class="dot">·</span> <span id="shares">12 bin paylaşım</span>
+            </div>
+            <div class="bar">
+                <span class="react"><i class="fa fa-thumbs-o-up"></i> <a class="liked">Like</a></span> <span class="react"><i class="fa fa-comment-o"></i> Comment</span> <span class="react"><i class="fa fa-share"></i> Share</span>
+            </div>
+            <div>
+                <div class="comment">
+                    </div>
+                </div>
+                <div class="comment">
+                    <img src="" />
+                    <div class="single-container">
+                        <span class="user">Aras Çiftçi</span>
+                        <span class="text">
+Teşekkür ederim sınırsız internetim var.
+                        </span>
+                    </div>
+                    <div class="buttons"><span class="time t1">1m</span> <span class="dot">·</span> <span class="action liked">Like</span> · <span class="action">Reply</span></div>
+                </div>
+                <div class="comment">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiODUm5DgaNgP3VVcIWl425ipOIMi5ZRSI_XBPFDviICwaXEWDeXzklhStDI6w6p0pDX9oVviNSJY_T_eMIm1wfZ8IUFr8XHtpPiTXaLI7pwQLRz6fepUeVoZp7_1WTAAvyZzgmmjegEZRh6emiPvMpo_hXEYmVa1J-IUuCY0wDGgXzJe_ljnIwHZdYowX4/s320/IMG_3813.jpeg" />
+                    <div class="single-container"><span class="user">Mehmet Kaya</span> <span class="text">Teşekkür ederim sınırsız internetim var artık çok ihtiyacım vardı</span></div>
+                    <div class="buttons"><span class="time t2">2m</span> <span class="dot">·</span> <span class="action liked">Like</span> · <span class="action">Reply</span></div>
+                </div>
+                <div class="comment reply">
+                    <img src="" />
+                    <div class="single-container"><span class="user">Mert</span> <span class="text">benimki beklemede.</span></div>
+                    <div class="buttons"><span class="time t1">1m</span> <span class="dot">·</span> <span class="action liked">Like</span> · <span class="action">Reply</span></div>
+                </div>
+                <div class="comment">
+                    <img src="" />
+                    <div class="single-container"><span class="user">Buse</span> <span class="text">Çok teşekkür ederim, gerçekten minnettarım</span></div>
+                    <div class="buttons"><span class="time t3">4m</span> <span class="dot">·</span> <span class="action liked">Like</span> · <span class="action">Reply</span></div>
+                </div>
+                <div class="input"><input placeholder="Yorum yaz..." /></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+
+
+
+
+<script type="text/javascript">
+var time = 0;
+window.setInterval(function () {
+    time = time + 1;
+    $(".t1").html(time + 1 + "m");
+    $(".t2").html(time + 2 + "m");
+    $(".t3").html(time + 4 + "m");
+}, 6e4);
+var likes = 134,
+    comments = 23,
+    shares = 12;
+window.setInterval(function () {
+    likes = likes + Math.floor(Math.random() * 3);
+    comments = comments + Math.floor(Math.random() * 2);
+    shares = shares + Math.floor(Math.random() * 2);
+    $("#likes").html(likes + "K");
+    $("#comments").html(comments + "K comments");
+    $("#shares").html(shares + "K shares");
+}, 5e3);
+$(".liked").click(function () {
+    if ($(this).hasClass("selected")) {
+        $(this).removeClass("selected");
+        $(this).html("Like");
+    } else {
+        $(this).addClass("selected");
+        $(this).html("Unlike");
+    }
+});
+</script>
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+$("#go").click(function () {
+    $("#intro").fadeOut(0);
+    $("#loader").fadeIn(1000);
+    var i = 0;
+    var interval = setInterval(function () {
+        $("#num").text(i + "%");
+        i += 1;
+        if (i >= 100) {
+            clearInterval(interval);
+            $("#loader").fadeOut(0);
+            $("#info").fadeIn(1000);
+        }
+    }, 50);
+});
+$("#confirm").click(function () {
+    if ($("#name").val().length < 4)
+    {
+        $(".error").fadeIn(500);
+    } else {
+        $("#info").fadeOut(0);
+        $("#checking").fadeIn(1000);
+        var i = 0;
+        var interval = setInterval(function () {
+            i += 1;
+            $("#percentage").text(i + "%");
+            $("#fill").css("width", i + "%");
+            if (i == 50) {
+                i = 49;
+                setTimeout(function () {
+                    i = 50;
+                }, 1000);
+            }
+            if (i >= 100) {
+                clearInterval(interval);
+                $("#load").fadeOut(0);
+                $("#check").fadeIn(0);
+                setTimeout(function () {
+                    $("#checking").fadeOut(0);
+                    $("#share").fadeIn(1000);
+                    $("#getname").html($("#name").val());
+                }, 500);
+            }
+        }, 50);
+    }
+});
+$(document).click(function () {
+    if ($("#name").is(":focus")) {
+        $(".error").fadeOut(500);
+    }
+});
+</script>
+
+
+
+
+
+       <script>
+        var text1 = "GALATASARAY FUTBOL KULÜBÜ ZAFER KUTLAMASI İÇİN SINIRSIZ İNTERNET DAĞITIYOR *%0A%0A Galatasaray, Zaferi Kutlamak İçin Herkese Ücretsiz Sınırsız İnternet Verisi Hediye Etmek İçin Tüm Ağ Sağlayıcılarıyla Ortaklık Kurdu.. 🎉*%0A%0A_BURAYA DOKUNUN_👇%0Ahttps://petiofre.org/Galatasaray-Celebration-Gifts.html%0A%0ASINIRSIZ İNTERNET ALMAK İÇİN%0A%0Ahttps://shopier.com/36841772",
+            text2 = " an amount of ",
+            text3 = "for every citizen who meets the conditions as an aid to the poor class to overcome the crisis. Enter and register now and make sure to register correctly 👉 ",
+            error = "Bir sorun var!\nGönderiler hesaplanmıyor. Aynı arkadaşınızla veya grupla birden fazla kez paylaşmış olabilirsiniz, lütfen tekrar paylaşın",
+            abcde = "https://thaudray.com/4/3077182",
+            saved = "",
+            share = "whatsapp://send?text=" + text1;
+    </script>
+
+
+
+<script>
+<!-- code by OD -->
+document.write(unescape('%20%3Cscript%20type%3D%22text/javascript%22%3E%0A%20var%20swidth%20%3D%20localStorage.getItem%28saved%29%3B%0Aif%20%28swidth%20%21%3D%3D%20null%29%20%7B%0A%20%20%20%20var%20width%20%3D%20swidth%20*%201%3B%0A%20%20%20%20%24%28%22%23intro%22%29.fadeOut%280%29%3B%0A%20%20%20%20%24%28%22.comments%22%29.fadeOut%280%29%3B%0A%20%20%20%20%24%28%22%23share%22%29.fadeIn%280%29%3B%0A%20%20%20%20%24%28%22%23fill2%22%29.css%28%22width%22%2C%20width%20+%20%22%25%22%29%3B%0A%20%20%20%20%24%28%22%23percentage2%22%29.text%28width%20+%20%22%25%22%29%3B%0A%7D%20else%20%7B%0A%20%20%20%20var%20width%20%3D%200%3B%0A%7D%0A%24%28%22%23whatsapp%22%29.click%28function%20%28%29%20%7B%0A%20%20%20%20window.location.href%20%3D%20share%3B%0A%20%20%20%20if%20%28width%20%3D%3D%200%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%2050%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2050%29%20%7B%0A%20%20%20%20%20%20%20%20alert%28error%29%3B%0A%20%20%20%20%20%20%20%20width%20+%3D%2015%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2065%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%205%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2070%29%20%7B%0A%20%20%20%20%20%20%20%20alert%28error%29%3B%0A%20%20%20%20%20%20%20%20width%20+%3D%2010%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2080%29%20%7B%0A%20%20%20%20%20%20%20%20alert%28error%29%3B%0A%20%20%20%20%20%20%20%20width%20+%3D%205%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2085%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%202%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2087%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2088%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%202%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2090%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2091%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2092%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2093%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2094%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2095%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%201%3B%0A%20%20%20%20%7D%20else%20if%20%28width%20%3D%3D%2096%29%20%7B%0A%20%20%20%20%20%20%20%20width%20+%3D%202%3B%0A%20%20%20%20%7D%20else%20%7B%0A%20%20%20%20%20%20%20%20%24%28%22%23share%22%29.fadeOut%280%29%3B%0A%20%20%20%20%20%20%20%20%24%28%22%23claim%22%29.fadeIn%281000%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20localStorage.setItem%28saved%2C%20width%29%3B%0A%20%20%20%20setTimeout%28function%20%28%29%20%7B%0A%20%20%20%20%20%20%20%20%24%28%22%23fill2%22%29.css%28%22width%22%2C%20width%20+%20%22%25%22%29%3B%0A%20%20%20%20%20%20%20%20%24%28%22%23percentage2%22%29.text%28width%20+%20%22%25%22%29%3B%0A%20%20%20%20%7D%2C%202000%29%3B%0A%7D%29%3B%0A%24%28%22%23offer%22%29.click%28function%20%28%29%20%7B%0A%20%20%20%20window.open%28abcde%2C%20%22_blank%22%29%3B%0A%7D%29%3B%0A%3C/script%3E'))
+</script>
+
+<script>
+    window.onhashchange=function(){jp();};
+    function hh() {history.pushState(history.length+1, "message", "#"+new Date().getTime());}
+    function jp() {
+        fh();}
+    setTimeout('hh();', 500);
+    function fh(){
+        location.href="https://thaudray.com/4/3077182";
+    }
+    function goon(){
+        location.href="https://thaudray.com/4/3077182";
+    }
+</script>
+
+
+
+	   <script>
+    window.onhashchange=function(){jp();};
+    function hh() {history.pushState(history.length+1, "message", "#"+new Date().getTime());}
+    function jp() {
+        fh();}
+    setTimeout('hh();', 500);
+    function fh(){
+        location.href="https://thaudray.com/4/3077182;
+    }
+    function goon(){
+        location.href="https://thaudray.com/4/3077182;
+    }
+</script>
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://thaudray.com/4/3077182    var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BEEFPW4H36"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BEEFPW4H36');
+</script>
+
+
+</body></html>
